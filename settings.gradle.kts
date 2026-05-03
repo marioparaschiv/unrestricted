@@ -1,0 +1,12 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        maven("https://gitlab.com/api/v4/projects/80566527/packages/maven")
+    }
+}
+
+plugins {
+    id("org.gradle.toolchains.foojay-resolver-convention") version "0.8.+"
+}
+
+rootProject.name = "unrestricted"
