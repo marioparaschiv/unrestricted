@@ -1,6 +1,6 @@
 # Unrestricted
 
-A Weave Loader mod for Lunar Client (Minecraft 1.8.9) that removes a handful of client-side restrictions:
+A [Weave](https://github.com/Weave-MC/Weave-Loader) mod for Lunar Client (Minecraft 1.8.9) that removes a handful of client-side restrictions:
 
 - **Mod blacklist** — ignores server-pushed mod-blacklist enforcement
 - **Polling rate** — disables Lunar's high-poll-rate detection thread
